@@ -1,0 +1,9 @@
+{
+  "name": "wedding-card-preview-2026",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node generate-worker.mjs",
+    "validate": "node generate-worker.mjs"
+  }
+}
